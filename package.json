@@ -1,0 +1,17 @@
+{
+  "name": "cc-skill-intro",
+  "version": "1.0.0",
+  "description": "Claude Code 스킬 입문 가이드 — 웹 ebook",
+  "main": "index.js",
+  "scripts": {
+    "check": "node js/check-overflow.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "노모어매뉴얼",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright": "^1.58.2"
+  }
+}

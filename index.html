@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1920">
+    <title>Claude Code 스킬 입문 — AI에게 일 시키는 첫걸음</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="slides-container">
+        <!-- ============================================
+             CH0. 표지 + 인트로 (슬라이드 1~3)
+             ============================================ -->
+
+        <!-- 슬라이드 1: 표지 (밀도 A) -->
+        <div id="slide-1" class="slide cover-slide active">
+            <div class="cover-content">
+                <div class="cover-label">NoMoreManual Ebook Series</div>
+                <h1 class="cover-title">Claude Code<br>스킬 입문</h1>
+                <p class="cover-desc">AI에게 일 시키는 첫걸음,<br>코딩 없이 한국어로 시작합니다</p>
+                <div class="cover-badge">50대도 10분이면 나만의 AI 스킬 완성</div>
+                <p class="cover-author">노모어매뉴얼 | 2026</p>
+            </div>
+            <span class="slide-number">1</span>
+        </div>
+
+        <!-- 슬라이드 2: 이 책의 약속 (밀도 B) -->
+        <div id="slide-2" class="slide density-b bg-cool">
+            <h2 class="slide-title">이 책의 약속 — 누구를 위한 책인가요?</h2>
+            <div class="slide-body">
+                <div class="slide-text">
+                    <div class="icon-grid" style="grid-template-columns: 1fr 1fr;">
+                        <div class="icon-card">
+                            <div class="card-icon">🎯</div>
+                            <div class="card-content">
+                                <h4>이런 분을 위해 썼습니다</h4>
+                                <p>"AI가 좋다는데, 어디서부터<br>시작해야 할지 모르겠다"는 분</p>
+                            </div>
+                        </div>
+                        <div class="icon-card">
+                            <div class="card-icon">⚡</div>
+                            <div class="card-content">
+                                <h4>코딩? 전혀 몰라도 됩니다</h4>
+                                <p>이 책의 모든 것은<br><strong>한국어 명령</strong>으로 동작합니다</p>
+                            </div>
+                        </div>
+                        <div class="icon-card">
+                            <div class="card-icon">🏆</div>
+                            <div class="card-content">
+                                <h4>읽고 나면</h4>
+                                <p>AI에게 "알아서 해줘"라고<br>시킬 수 있게 됩니다</p>
+                            </div>
+                        </div>
+                        <div class="icon-card">
+                            <div class="card-icon">📖</div>
+                            <div class="card-content">
+                                <h4>읽는 데 약 20분</h4>
+                                <p>그림과 비유 중심이라<br>쉽게 읽힙니다</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="chapter-indicator">CH0 · 시작하기</span>
+            <span class="slide-number">2</span>
+        </div>
+
+        <!-- 슬라이드 3: 목차 (밀도 B) -->
+        <div id="slide-3" class="slide density-b">
+            <h2 class="slide-title">목차</h2>
+            <div class="slide-body">
+                <div class="slide-text">
+                    <div class="icon-grid" style="grid-template-columns: 1fr 1fr;">
+                        <div class="icon-card">
+                            <div class="card-icon" style="background: var(--bg-cool); color: var(--primary);">1</div>
+                            <div class="card-content">
+                                <h4>Claude Code가 뭔가요?</h4>
+                                <p>AI 비서의 새로운 형태 — 개념 이해</p>
+                            </div>
+                        </div>
+                        <div class="icon-card">
+                            <div class="card-icon" style="background: var(--bg-amber-tint); color: var(--accent);">2</div>
+                            <div class="card-content">
+                                <h4>스킬이란 무엇인가?</h4>
+                                <p>AI에게 가르친 업무 레시피 이해하기</p>
+                            </div>
+                        </div>
+                        <div class="icon-card">
+                            <div class="card-icon" style="background: var(--bg-cool); color: var(--primary);">3</div>
+                            <div class="card-content">
+                                <h4>스킬 따라 써보기</h4>
+                                <p>5분이면 충분 — 직접 체험하기</p>
+                            </div>
+                        </div>
+                        <div class="icon-card">
+                            <div class="card-icon" style="background: var(--bg-amber-tint); color: var(--accent);">4</div>
+                            <div class="card-content">
+                                <h4>나만의 첫 스킬 만들기</h4>
+                                <p>10분 완성 — 직접 만들어보기</p>
+                            </div>
+                        </div>
+                        <div class="icon-card">
+                            <div class="card-icon" style="background: var(--bg-cool); color: var(--primary);">5</div>
+                            <div class="card-content">
+                                <h4>더 잘 쓰는 팁</h4>
+                                <p>실수 피하고, 효과 높이는 비결</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="chapter-indicator">CH0 · 목차</span>
+            <span class="slide-number">3</span>
+        </div>
+
+        <!-- ============================================
+             CH1. Claude Code가 뭔가요? (슬라이드 4~8)
+             ============================================ -->
+
+        <!-- 슬라이드 4: CH1 표지 (밀도 A) -->
+        <div id="slide-4" class="slide chapter-cover">
+            <div class="chapter-number">1</div>
+            <div class="chapter-label">Chapter 1</div>
+            <h2 class="chapter-title">Claude Code가<br>뭔가요?</h2>
+            <p class="chapter-subtitle">채팅을 넘어 직접 일하는 AI를 만나봅니다</p>
+            <span class="slide-number">4</span>
+        </div>
+
+        <!-- 슬라이드 5: AI 비서의 탄생 (밀도 B) -->
+        <div id="slide-5" class="slide density-b">
+            <h2 class="slide-title">AI가 "대답"만 하던 시대는 끝났습니다</h2>
+            <div class="slide-body">
+                <div class="slide-text">
+                    <p style="font-size: 24px; margin-bottom: 28px; color: var(--text-medium);">
+                        ChatGPT는 질문에 <strong>대답</strong>합니다.<br>
+                        Claude Code는 지시를 받으면 <strong class="highlight">직접 실행</strong>합니다.
+                    </p>
+                    <div class="icon-grid" style="grid-template-columns: 1fr 1fr;">
+                        <div class="icon-card">
+                            <div class="card-icon">💬</div>
+                            <div class="card-content">
+                                <h4>기존 AI (ChatGPT 등)</h4>
+                                <p>"블로그 글 써줘" → 글을 <strong>보여줌</strong><br>
+                                직접 복사해서 올려야 함</p>
+                            </div>
+                        </div>
+                        <div class="icon-card">
+                            <div class="card-icon" style="background: var(--bg-amber-tint);">🤖</div>
+                            <div class="card-content">
+                                <h4>Claude Code</h4>
+                                <p>"블로그 글 써줘" → 파일 생성 + 저장<br>
+                                <strong class="highlight-gold">직접 만들어서 전달!</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="chapter-indicator">CH1 · Claude Code</span>
+            <span class="slide-number">5</span>
+        </div>
+
+        <!-- 슬라이드 6: ChatGPT vs Claude vs Claude Code (밀도 C) -->
+        <div id="slide-6" class="slide density-c">
+            <h2 class="slide-title">한눈에 비교 — 뭐가 다른가요?</h2>
+            <div class="slide-body">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 22%;">구분</th>
+                            <th style="width: 26%;">ChatGPT</th>
+                            <th style="width: 26%;">Claude (웹)</th>
+                            <th style="width: 26%;">Claude Code</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>사용 방식</strong></td>
+                            <td>웹 브라우저에서 채팅</td>
+                            <td>웹 브라우저에서 채팅</td>
+                            <td><strong class="highlight">내 컴퓨터에서 실행</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>할 수 있는 일</strong></td>
+                            <td>질문 답변, 글쓰기</td>
+                            <td>질문 답변, 글쓰기</td>
+                            <td><strong class="highlight">파일 만들기, 코드 실행, 자동화</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>비유하면</strong></td>
+                            <td>백과사전</td>
+                            <td>똑똑한 상담사</td>
+                            <td><strong class="highlight-gold">직접 일하는 비서</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>결과물</strong></td>
+                            <td>텍스트 답변</td>
+                            <td>텍스트 답변</td>
+                            <td><strong class="highlight">실제 파일, 프로그램, 웹사이트</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>코딩 필요?</strong></td>
+                            <td>필요 없음</td>
+                            <td>필요 없음</td>
+                            <td><strong class="highlight">필요 없음 (한국어 OK)</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="gold-box" style="margin-top: 24px; padding: 16px 24px;">
+                    <strong>핵심:</strong> Claude Code = 대답만 하는 AI가 아니라, <strong class="highlight-gold">직접 일을 처리하는 AI 비서</strong>입니다.
+                </div>
+            </div>
+            <span class="chapter-indicator">CH1 · 비교</span>
+            <span class="slide-number">6</span>
+        </div>
+
+        <!-- 슬라이드 7: 설치부터 첫 대화까지 (밀도 B) -->
+        <div id="slide-7" class="slide density-b bg-cool">
+            <h2 class="slide-title">시작하기 — 3단계면 충분합니다</h2>
+            <div class="slide-body">
+                <div class="slide-text">
+                    <div class="process-blocks">
+                        <div class="process-block">
+                            <div class="block-number">1</div>
+                            <h4>설치하기</h4>
+                            <p>Claude Code 앱을<br>컴퓨터에 설치합니다<br><small style="color: var(--text-light);">Mac / Windows 모두 가능</small></p>
+                        </div>
+                        <div class="process-block">
+                            <div class="block-number">2</div>
+                            <h4>실행하기</h4>
+                            <p>터미널(검은 화면)이<br>자동으로 열립니다<br><small style="color: var(--text-light);">여기서 AI와 대화합니다</small></p>
+                        </div>
+                        <div class="process-block gold">
+                            <div class="block-number">3</div>
+                            <h4>말 걸기</h4>
+                            <p><strong>"안녕, 자기소개 해줘"</strong><br>한국어로 말하면 끝!<br><small style="color: var(--text-light);">첫 대화 성공!</small></p>
+                        </div>
+                    </div>
+                    <div class="tip-box" style="margin-top: 24px;">
+                        <div class="box-title">💡 팁</div>
+                        <p>설치 방법이 어려우시면, 노모어매뉴얼 유튜브에서 "Claude Code 설치" 영상을 검색하세요!</p>
+                    </div>
+                </div>
+            </div>
+            <span class="chapter-indicator">CH1 · 시작하기</span>
+            <span class="slide-number">7</span>
+        </div>
+
+        <!-- 슬라이드 8: CH1 핵심 정리 (밀도 B) -->
+        <div id="slide-8" class="slide density-b">
+            <h2 class="slide-title">Chapter 1 핵심 정리</h2>
+            <div class="slide-body">
+                <div class="slide-text">
+                    <div class="gold-box" style="padding: 32px;">
+                        <h3 style="font-size: 28px; font-weight: 700; margin-bottom: 24px; color: var(--accent-warm);">🎯 기억할 3가지</h3>
+                        <ol class="numbered-list">
+                            <li><strong>Claude Code는 "실행하는 AI"</strong> — 대답만 하지 않고, 직접 파일을 만들고 일을 처리합니다</li>
+                            <li><strong>코딩이 필요 없습니다</strong> — 한국어로 말하면 AI가 알아서 코드로 변환합니다</li>
+                            <li><strong>설치 → 실행 → 말 걸기</strong> — 이 3단계면 바로 시작할 수 있습니다</li>
+                        </ol>
+                    </div>
+                    <div class="quote-block" style="margin-top: 28px;">
+                        "ChatGPT가 '아는 친구'라면, Claude Code는 '일하는 비서'입니다."
+                    </div>
+                </div>
+            </div>
+            <span class="chapter-indicator">CH1 · 핵심 정리</span>
+            <span class="slide-number">8</span>
+        </div>
+
+        <!-- ============================================
+             CH2. 스킬이란 무엇인가? (슬라이드 9~13)
+             ============================================ -->
+
+        <!-- 슬라이드 9: CH2 표지 (밀도 A) -->
+        <div id="slide-9" class="slide chapter-cover">
+            <div class="chapter-number">2</div>
+            <div class="chapter-label">Chapter 2</div>
+            <h2 class="chapter-title">스킬이란<br>무엇인가?</h2>
+            <p class="chapter-subtitle">AI에게 가르친 업무 레시피를 이해합니다</p>
+            <span class="slide-number">9</span>
+        </div>
+
+        <!-- 슬라이드 10: 요리 레시피 비유 (밀도 B) -->
+        <div id="slide-10" class="slide density-b bg-cool">
+            <h2 class="slide-title">"스킬 = AI에게 가르친 업무 레시피"</h2>
+            <div class="slide-body">
+                <div class="slide-text">
+                    <p style="font-size: 24px; margin-bottom: 28px; color: var(--text-medium);">
+                        요리 레시피를 떠올려 보세요.<br>
+                        재료를 넣고 순서대로 따라하면 <strong class="highlight">누구나 같은 요리</strong>가 완성됩니다.
+                    </p>
+                    <div class="icon-grid" style="grid-template-columns: 1fr 1fr;">
+                        <div class="icon-card">
+                            <div class="card-icon">🍳</div>
+                            <div class="card-content">
+                                <h4>요리 레시피</h4>
+                                <p>재료 준비 → 손질 → 볶기 → 양념 → 완성<br>
+                                <strong>순서만 따라하면 맛있는 요리!</strong></p>
+                            </div>
+                        </div>
+                        <div class="icon-card">
+                            <div class="card-icon" style="background: var(--bg-amber-tint);">🤖</div>
+                            <div class="card-content">
+                                <h4>AI 스킬</h4>
+                                <p>주제 받기 → 조사 → 정리 → 작성 → 완성<br>
+                                <strong class="highlight-gold">명령 한 줄이면 AI가 자동 실행!</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="info-box" style="margin-top: 20px;">
+                        <div class="box-title">즉, 스킬이란?</div>
+                        <p>"이 일은 이렇게 해"라고 AI에게 <strong>업무 순서를 가르쳐둔 것</strong>입니다.<br>
+                        한 번 가르치면, 다음부터는 <strong class="highlight">명령 한 줄</strong>로 똑같은 결과를 받습니다.</p>
+                    </div>
+                </div>
+            </div>
+            <span class="chapter-indicator">CH2 · 스킬 개념</span>
+            <span class="slide-number">10</span>
+        </div>
+
+        <!-- 슬라이드 11: Before/After 비교 (밀도 C) -->
+        <div id="slide-11" class="slide density-c">
+            <h2 class="slide-title">스킬이 하는 일 — Before vs After</h2>
+            <div class="slide-body">
+                <div class="vs-layout">
+                    <div class="vs-side before">
+                        <div class="vs-side-title" style="color: #EF4444;">❌ 스킬 없이 (매번 수작업)</div>
+                        <ul class="styled-list">
+                            <li>블로그 글을 쓸 때마다 처음부터 구성</li>
+                            <li>매번 "이렇게 써줘, 저렇게 해줘" 반복</li>
+                            <li>결과물 품질이 들쭉날쭉</li>
+                            <li>시간이 오래 걸림</li>
+                        </ul>
+                    </div>
+                    <div class="vs-divider">→</div>
+                    <div class="vs-side after">
+                        <div class="vs-side-title" style="color: var(--primary);">✅ 스킬 사용 (자동화)</div>
+                        <ul class="styled-list">
+                            <li><strong>/블로그</strong> 한 줄이면 자동 실행</li>
+                            <li>매번 같은 품질, 같은 구조</li>
+                            <li>AI가 알아서 순서대로 처리</li>
+                            <li><strong class="highlight-gold">5분 → 30초로 단축!</strong></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="gold-box" style="margin-top: 20px; padding: 14px 24px;">
+                    <strong>한마디로:</strong> 매번 처음부터 설명하던 것을 <strong class="highlight-gold">한 번 가르치고, 반복 사용</strong>하는 것이 스킬입니다.
+                </div>
+            </div>
+            <span class="chapter-indicator">CH2 · Before/After</span>
+            <span class="slide-number">11</span>
+        </div>
+
+        <!-- 슬라이드 12: 스킬의 3가지 구성요소 (밀도 B) -->
+        <div id="slide-12" class="slide density-b">
+            <h2 class="slide-title">스킬의 3가지 구성요소</h2>
+            <div class="slide-body">
+                <div class="slide-text">
+                    <p style="font-size: 22px; margin-bottom: 24px; color: var(--text-medium);">
+                        모든 스킬은 딱 <strong class="highlight">3가지</strong>만 알면 됩니다:
+                    </p>
+                    <div class="process-blocks">
+                        <div class="process-block">
+                            <div class="block-number">1</div>
+                            <h4>이름</h4>
+                            <p>"이 스킬을 뭐라고<br>부를까?"<br><small style="color: var(--text-light);">예: /블로그, /요약</small></p>
+                        </div>
+                        <div class="process-block">
+                            <div class="block-number">2</div>
+                            <h4>설명</h4>
+                            <p>"이 스킬은 무슨 일을<br>하는 건가?"<br><small style="color: var(--text-light);">예: SEO 최적화 블로그 글 작성</small></p>
+                        </div>
+                        <div class="process-block gold">
+                            <div class="block-number">3</div>
+                            <h4>단계</h4>
+                            <p>"어떤 순서로<br>실행할까?"<br><small style="color: var(--text-light);">예: 키워드 분석 → 초안 → 교정</small></p>
+                        </div>
+                    </div>
+                    <div class="tip-box" style="margin-top: 24px;">
+                        <div class="box-title">💡 쉽게 기억하세요</div>
+                        <p><strong>이름</strong> = 요리 이름 (김치찌개) / <strong>설명</strong> = 어떤 요리인지 (매콤한 찌개) / <strong>단계</strong> = 레시피 순서 (재료 → 끓이기 → 간)</p>
+                    </div>
+                </div>
+            </div>
+            <span class="chapter-indicator">CH2 · 구성요소</span>
+            <span class="slide-number">12</span>
+        </div>
+
+        <!-- 슬라이드 13: CH2 핵심 정리 (밀도 B) -->
+        <div id="slide-13" class="slide density-b bg-warm">
+            <h2 class="slide-title">Chapter 2 핵심 정리</h2>
+            <div class="slide-body">
+                <div class="slide-text">
+                    <div class="gold-box" style="padding: 32px;">
+                        <h3 style="font-size: 28px; font-weight: 700; margin-bottom: 24px; color: var(--accent-warm);">🎯 기억할 3가지</h3>
+                        <ol class="numbered-list">
+                            <li><strong>스킬 = 업무 레시피</strong> — AI에게 "이 일은 이렇게 해"라고 가르쳐둔 것입니다</li>
+                            <li><strong>한 번 만들면 반복 사용</strong> — 명령 한 줄로 매번 같은 품질의 결과물을 받습니다</li>
+                            <li><strong>3요소만 기억</strong> — 이름, 설명, 단계. 이 3가지가 스킬의 전부입니다</li>
+                        </ol>
+                    </div>
+                    <p style="font-size: 24px; text-align: center; margin-top: 28px; color: var(--text-medium);">
+                        다음 장에서 <strong class="highlight">직접 스킬을 사용</strong>해봅니다! →
+                    </p>
+                </div>
+            </div>
+            <span class="chapter-indicator">CH2 · 핵심 정리</span>
+            <span class="slide-number">13</span>
+        </div>
+
+        <!-- ============================================
+             CH3. 스킬 따라 써보기 (슬라이드 14~18)
+             ============================================ -->
+
+        <!-- 슬라이드 14: CH3 표지 (밀도 A) -->
+        <div id="slide-14" class="slide chapter-cover">
+            <div class="chapter-number">3</div>
+            <div class="chapter-label">Chapter 3</div>
+            <h2 class="chapter-title">스킬<br>따라 써보기</h2>
+            <p class="chapter-subtitle">5분이면 충분합니다 — 직접 체험해봅시다</p>
+            <span class="slide-number">14</span>
+        </div>
+
+        <!-- 슬라이드 15: 슬래시 명령어란? (밀도 B) -->
+        <div id="slide-15" class="slide density-b bg-cool">
+            <h2 class="slide-title">슬래시(/) 명령어란?</h2>
+            <div class="slide-body">
+                <div class="slide-text">
+                    <p style="font-size: 24px; margin-bottom: 24px; color: var(--text-medium);">
+                        스킬을 실행하는 방법은 간단합니다.<br>
+                        <strong class="highlight">/스킬이름</strong>을 입력하면 끝!
+                    </p>
+                    <div class="icon-grid" style="grid-template-columns: 1fr 1fr;">
+                        <div class="icon-card">
+                            <div class="card-icon">⌨️</div>
+                            <div class="card-content">
+                                <h4>입력 방법</h4>
+                                <p>Claude Code 화면에서<br><code>/블로그</code> 라고 치면<br>→ 블로그 글 쓰기 스킬이 실행됩니다</p>
+                            </div>
+                        </div>
+                        <div class="icon-card">
+                            <div class="card-icon" style="background: var(--bg-amber-tint);">📋</div>
+                            <div class="card-content">
+                                <h4>주제도 함께</h4>
+                                <p><code>/블로그 AI 활용법</code> 이렇게<br>주제를 뒤에 붙이면<br>→ 그 주제로 글을 써줍니다</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="warning-box" style="margin-top: 20px;">
+                        <div class="box-title">⚠️ 참고</div>
+                        <p>스킬을 쓰려면 먼저 해당 스킬이 <strong>설치되어 있어야</strong> 합니다. 4장에서 만드는 법을 배웁니다.</p>
+                    </div>
+                </div>
+            </div>
+            <span class="chapter-indicator">CH3 · 슬래시 명령어</span>
+            <span class="slide-number">15</span>
+        </div>
+
+        <!-- 슬라이드 16: 실전 — 블로그 글 스킬 (밀도 C) -->
+        <div id="slide-16" class="slide density-c">
+            <h2 class="slide-title">실전 따라하기 ① — 블로그 글 쓰기</h2>
+            <div class="slide-body">
+                <div class="flow-horizontal" style="margin-bottom: 24px;">
+                    <div class="flow-step active">
+                        <div class="step-icon">⌨️</div>
+                        <div class="step-label">명령 입력</div>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <div class="step-icon">🔄</div>
+                        <div class="step-label">AI 작업 중</div>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step gold">
+                        <div class="step-icon">✅</div>
+                        <div class="step-label">결과 완성</div>
+                    </div>
+                </div>
+                <table class="comparison-table" style="font-size: 17px;">
+                    <thead>
+                        <tr>
+                            <th style="width: 20%;">단계</th>
+                            <th style="width: 40%;">여러분이 할 것</th>
+                            <th style="width: 40%;">AI가 하는 일</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Step 1</strong></td>
+                            <td><code>/블로그 "50대 건강 관리"</code> 입력</td>
+                            <td>주제를 받아들이고 작업 시작</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Step 2</strong></td>
+                            <td>기다리기 (30초~1분)</td>
+                            <td>키워드 분석 → 글 구성 → 초안 작성</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Step 3</strong></td>
+                            <td>결과물 확인하고 피드백</td>
+                            <td><strong class="highlight-gold">2000자 블로그 글 완성!</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="info-box" style="margin-top: 16px; padding: 12px 20px;">
+                    <strong>포인트:</strong> 여러분은 명령 한 줄 + 확인만! 나머지는 AI가 알아서 합니다.
+                </div>
+            </div>
+            <span class="chapter-indicator">CH3 · 블로그 실전</span>
+            <span class="slide-number">16</span>
+        </div>
+
+        <!-- 슬라이드 17: 실전 — 요약 스킬 (밀도 C) -->
+        <div id="slide-17" class="slide density-c">
+            <h2 class="slide-title">실전 따라하기 ② — 긴 글 요약하기</h2>
+            <div class="slide-body">
+                <div class="flow-horizontal" style="margin-bottom: 24px;">
+                    <div class="flow-step active">
+                        <div class="step-icon">📄</div>
+                        <div class="step-label">긴 글 준비</div>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <div class="step-icon">⌨️</div>
+                        <div class="step-label">명령 입력</div>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step gold">
+                        <div class="step-icon">📝</div>
+                        <div class="step-label">요약 완성</div>
+                    </div>
+                </div>
+                <table class="comparison-table" style="font-size: 17px;">
+                    <thead>
+                        <tr>
+                            <th style="width: 20%;">단계</th>
+                            <th style="width: 40%;">여러분이 할 것</th>
+                            <th style="width: 40%;">AI가 하는 일</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Step 1</strong></td>
+                            <td><code>/요약</code> 입력 + 긴 글 붙여넣기</td>
+                            <td>전체 내용을 읽고 분석 시작</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Step 2</strong></td>
+                            <td>기다리기 (10~20초)</td>
+                            <td>핵심 추출 → 구조화 → 요약 작성</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Step 3</strong></td>
+                            <td>요약 확인!</td>
+                            <td><strong class="highlight-gold">3줄 핵심 요약 완성!</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="tip-box" style="margin-top: 16px; padding: 12px 20px;">
+                    <div class="box-title">💡 활용 팁</div>
+                    <p>뉴스 기사, 보고서, 이메일 등 <strong>긴 글이면 뭐든</strong> 요약할 수 있습니다. 매일 쓰게 될 스킬!</p>
+                </div>
+            </div>
+            <span class="chapter-indicator">CH3 · 요약 실전</span>
+            <span class="slide-number">17</span>
+        </div>
+
+        <!-- 슬라이드 18: CH3 핵심 정리 (밀도 B) -->
+        <div id="slide-18" class="slide density-b">
+            <h2 class="slide-title">Chapter 3 핵심 정리</h2>
+            <div class="slide-body">
+                <div class="slide-text">
+                    <div class="gold-box" style="padding: 32px;">
+                        <h3 style="font-size: 28px; font-weight: 700; margin-bottom: 24px; color: var(--accent-warm);">🎯 기억할 3가지</h3>
+                        <ol class="numbered-list">
+                            <li><strong>/슬래시 + 스킬 이름</strong> — 이것만 기억하면 어떤 스킬이든 실행할 수 있습니다</li>
+                            <li><strong>여러분은 명령만, AI가 실행</strong> — 복잡한 과정은 AI가 자동으로 처리합니다</li>
+                            <li><strong>결과가 마음에 안 들면?</strong> — "좀 더 짧게", "말투 바꿔줘" 등 피드백하면 됩니다</li>
+                        </ol>
+                    </div>
+                    <p style="font-size: 24px; text-align: center; margin-top: 28px; color: var(--text-medium);">
+                        직접 해봤으니, 이제 <strong class="highlight">나만의 스킬을 만들어</strong>봅시다! →
+                    </p>
+                </div>
+            </div>
+            <span class="chapter-indicator">CH3 · 핵심 정리</span>
+            <span class="slide-number">18</span>
+        </div>
+
+        <!-- ============================================
+             CH4. 나만의 첫 스킬 만들기 (슬라이드 19~23)
+             ============================================ -->
+
+        <!-- 슬라이드 19: CH4 표지 (밀도 A) -->
+        <div id="slide-19" class="slide chapter-cover">
+            <div class="chapter-number">4</div>
+            <div class="chapter-label">Chapter 4</div>
+            <h2 class="chapter-title">나만의 첫 스킬<br>만들기</h2>
+            <p class="chapter-subtitle">10분이면 완성 — 세상에서 가장 쉬운 방법</p>
+            <span class="slide-number">19</span>
+        </div>
+
+        <!-- 슬라이드 20: SKILL.md 파일이란? (밀도 B) -->
+        <div id="slide-20" class="slide density-b bg-cool">
+            <h2 class="slide-title">스킬 파일(SKILL.md)이란?</h2>
+            <div class="slide-body">
+                <div class="slide-text">
+                    <p style="font-size: 24px; margin-bottom: 24px; color: var(--text-medium);">
+                        스킬은 <strong class="highlight">텍스트 파일 하나</strong>에 담깁니다.<br>
+                        이 파일에 AI가 따라야 할 순서를 적어두면 끝!
+                    </p>
+                    <div class="icon-grid" style="grid-template-columns: 1fr 1fr;">
+                        <div class="icon-card">
+                            <div class="card-icon">📄</div>
+                            <div class="card-content">
+                                <h4>파일 이름</h4>
+                                <p><code>SKILL.md</code> 라는 이름의<br>텍스트 파일입니다<br><small style="color: var(--text-light);">.md = 메모장 같은 형식</small></p>
+                            </div>
+                        </div>
+                        <div class="icon-card">
+                            <div class="card-icon" style="background: var(--bg-amber-tint);">📁</div>
+                            <div class="card-content">
+                                <h4>저장 위치</h4>
+                                <p>Claude Code가 알아볼 수 있는<br>특별한 폴더에 넣어둡니다<br><small style="color: var(--text-light);">위치도 AI에게 물어보면 됩니다!</small></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="info-box" style="margin-top: 20px;">
+                        <div class="box-title">핵심 포인트</div>
+                        <p>복잡한 프로그래밍이 아닙니다. <strong>메모장에 글을 쓰는 것</strong>과 같습니다. 한국어로 적어도 AI가 이해합니다!</p>
+                    </div>
+                </div>
+            </div>
+            <span class="chapter-indicator">CH4 · 스킬 파일</span>
+            <span class="slide-number">20</span>
+        </div>
+
+        <!-- 슬라이드 21: 따라 만들기 — 인사말 스킬 (밀도 D) -->
+        <div id="slide-21" class="slide density-d">
+            <h2 class="slide-title">따라 만들기 — "인사말 스킬"</h2>
+            <div class="slide-body">
+                <div class="two-column">
+                    <!-- 왼쪽: 코드 -->
+                    <div>
+                        <h3 class="sub-title" style="font-size: 20px;">📝 이렇게 적으세요</h3>
+                        <pre style="font-size: 15px; line-height: 1.7;">
+<span class="comment-kr"># 인사말 스킬</span>
+
+<span class="keyword">이름:</span> <span class="string">/인사말</span>
+<span class="keyword">설명:</span> <span class="string">상대방에 맞는 인사말을 만들어줍니다</span>
+
+<span class="keyword">## 실행 단계</span>
+
+<span class="variable">1.</span> 사용자에게 <span class="string">"누구에게 보낼 인사말인가요?"</span> 질문
+<span class="variable">2.</span> 상대방의 관계(직장 상사/친구/가족)를 파악
+<span class="variable">3.</span> 상황에 맞는 격식 수준 결정
+<span class="variable">4.</span> 따뜻하고 자연스러운 인사말 3개 작성
+<span class="variable">5.</span> 사용자가 선택할 수 있도록 제시</pre>
+                    </div>
+                    <!-- 오른쪽: 설명 -->
+                    <div>
+                        <h3 class="sub-title" style="font-size: 20px;">💡 하나씩 살펴보면</h3>
+                        <ul class="styled-list" style="font-size: 17px;">
+                            <li><strong>이름</strong> — /인사말 → 이걸 입력하면 스킬 실행</li>
+                            <li><strong>설명</strong> — AI가 무슨 일인지 이해하는 데 사용</li>
+                            <li><strong>단계 1~2</strong> — 정보 수집 (누구에게? 어떤 관계?)</li>
+                            <li><strong>단계 3~4</strong> — AI가 판단하고 결과물 생성</li>
+                            <li><strong>단계 5</strong> — 결과를 보여주고 선택하게 함</li>
+                        </ul>
+                        <div class="gold-box" style="padding: 14px 18px; margin-top: 16px;">
+                            <strong>이게 전부입니다!</strong><br>
+                            한국어로 순서를 적으면<br>AI가 알아서 실행합니다.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="chapter-indicator">CH4 · 따라 만들기</span>
+            <span class="slide-number">21</span>
+        </div>
+
+        <!-- 슬라이드 22: 테스트하고 수정하기 (밀도 C) -->
+        <div id="slide-22" class="slide density-c">
+            <h2 class="slide-title">만든 스킬, 테스트하고 수정하기</h2>
+            <div class="slide-body">
+                <div class="process-blocks">
+                    <div class="process-block">
+                        <div class="block-number">1</div>
+                        <h4>실행해보기</h4>
+                        <p>Claude Code에서<br><code>/인사말</code> 입력<br><small style="color: var(--text-light);">제대로 동작하는지 확인</small></p>
+                    </div>
+                    <div class="process-block">
+                        <div class="block-number">2</div>
+                        <h4>결과 확인</h4>
+                        <p>AI가 단계대로<br>잘 따라했나요?<br><small style="color: var(--text-light);">빠진 단계가 있나 확인</small></p>
+                    </div>
+                    <div class="process-block gold">
+                        <div class="block-number">3</div>
+                        <h4>피드백으로 개선</h4>
+                        <p>"좀 더 친근하게 해줘"<br>말하면 AI가 수정!<br><small style="color: var(--text-light);">몇 번 반복하면 완벽해집니다</small></p>
+                    </div>
+                </div>
+                <div class="tip-box" style="margin-top: 28px;">
+                    <div class="box-title">💡 수정이 쉽습니다</div>
+                    <p>스킬 파일은 <strong>메모장처럼 자유롭게 수정</strong>할 수 있습니다. 단계를 추가하거나, 표현을 바꾸거나, 순서를 바꿔도 됩니다.<br>
+                    <strong class="highlight">실수해도 괜찮습니다</strong> — 다시 수정하면 됩니다. AI는 화내지 않습니다! 😊</p>
+                </div>
+                <div class="info-box" style="margin-top: 16px; padding: 12px 20px;">
+                    <strong>Pro Tip:</strong> Claude Code에게 <strong>"이 스킬 좀 더 좋게 만들어줘"</strong>라고 하면 AI가 직접 개선해줍니다!
+                </div>
+            </div>
+            <span class="chapter-indicator">CH4 · 테스트</span>
+            <span class="slide-number">22</span>
+        </div>
+
+        <!-- 슬라이드 23: CH4 핵심 정리 (밀도 B) -->
+        <div id="slide-23" class="slide density-b bg-warm">
+            <h2 class="slide-title">Chapter 4 핵심 정리</h2>
+            <div class="slide-body">
+                <div class="slide-text">
+                    <div class="gold-box" style="padding: 32px;">
+                        <h3 style="font-size: 28px; font-weight: 700; margin-bottom: 24px; color: var(--accent-warm);">🎯 기억할 3가지</h3>
+                        <ol class="numbered-list">
+                            <li><strong>스킬 = 텍스트 파일 하나</strong> — SKILL.md에 한국어로 순서를 적으면 끝입니다</li>
+                            <li><strong>이름 + 설명 + 단계</strong> — 이 3가지만 적으면 AI가 알아서 실행합니다</li>
+                            <li><strong>수정은 자유롭게</strong> — 결과가 마음에 안 들면 단계를 고치면 됩니다</li>
+                        </ol>
+                    </div>
+                    <div class="quote-block" style="margin-top: 24px;">
+                        "축하합니다! 🎉 여러분의 첫 번째 AI 스킬이 완성되었습니다."
+                    </div>
+                </div>
+            </div>
+            <span class="chapter-indicator">CH4 · 핵심 정리</span>
+            <span class="slide-number">23</span>
+        </div>
+
+        <!-- ============================================
+             CH5. 더 잘 쓰는 팁 (슬라이드 24~26)
+             ============================================ -->
+
+        <!-- 슬라이드 24: CH5 표지 (밀도 A) -->
+        <div id="slide-24" class="slide chapter-cover">
+            <div class="chapter-number">5</div>
+            <div class="chapter-label">Chapter 5</div>
+            <h2 class="chapter-title">더 잘 쓰는<br>5가지 팁</h2>
+            <p class="chapter-subtitle">실수 피하고, 효과 높이는 비결</p>
+            <span class="slide-number">24</span>
+        </div>
+
+        <!-- 슬라이드 25: 팁 5가지 (밀도 C) -->
+        <div id="slide-25" class="slide density-c bg-cool">
+            <h2 class="slide-title">스킬을 200% 활용하는 5가지 팁</h2>
+            <div class="slide-body">
+                <div class="icon-grid" style="grid-template-columns: 1fr 1fr;">
+                    <div class="icon-card">
+                        <div class="card-icon">1️⃣</div>
+                        <div class="card-content">
+                            <h4>구체적으로 지시하세요</h4>
+                            <p>❌ "글 써줘"<br>✅ <strong>"50대 건강 관리 블로그, 2000자, 친근한 말투"</strong></p>
+                        </div>
+                    </div>
+                    <div class="icon-card">
+                        <div class="card-icon">2️⃣</div>
+                        <div class="card-content">
+                            <h4>단계를 나누세요</h4>
+                            <p>❌ "전부 한꺼번에 해줘"<br>✅ <strong>"먼저 조사하고, 그다음 초안 써줘"</strong></p>
+                        </div>
+                    </div>
+                    <div class="icon-card">
+                        <div class="card-icon">3️⃣</div>
+                        <div class="card-content">
+                            <h4>피드백을 주세요</h4>
+                            <p>"좋은데, 좀 더 쉽게 써줘"<br><strong>AI는 피드백으로 성장합니다</strong></p>
+                        </div>
+                    </div>
+                    <div class="icon-card">
+                        <div class="card-icon">4️⃣</div>
+                        <div class="card-content">
+                            <h4>잘 된 스킬은 저장하세요</h4>
+                            <p>완성된 스킬은 파일로 보관<br><strong>다음에 또 쓸 수 있습니다!</strong></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gold-box" style="margin-top: 20px; padding: 16px 24px;">
+                    <strong>5️⃣ 보너스 팁:</strong> 마음에 드는 스킬을 <strong class="highlight-gold">다른 사람과 공유</strong>하세요. 파일 하나만 보내면 누구든 바로 사용 가능합니다!
+                </div>
+            </div>
+            <span class="chapter-indicator">CH5 · 활용 팁</span>
+            <span class="slide-number">25</span>
+        </div>
+
+        <!-- 슬라이드 26: 자주 하는 실수 (밀도 C) -->
+        <div id="slide-26" class="slide density-c">
+            <h2 class="slide-title">초보자가 자주 하는 3가지 실수</h2>
+            <div class="slide-body">
+                <div class="danger-box" style="margin-bottom: 20px;">
+                    <div class="box-title" style="color: #EF4444;">❌ 실수 1: 한꺼번에 너무 많이 시키기</div>
+                    <p>"블로그 쓰고, 이미지 만들고, SNS에 올려줘" → AI가 혼란스러워합니다<br>
+                    <strong class="highlight">✅ 해결:</strong> 한 가지씩 나눠서 시키세요. "먼저 블로그만 써줘"</p>
+                </div>
+                <div class="danger-box" style="margin-bottom: 20px;">
+                    <div class="box-title" style="color: #EF4444;">❌ 실수 2: 너무 모호하게 말하기</div>
+                    <p>"좋은 거 만들어줘" → AI가 무엇을 원하는지 모릅니다<br>
+                    <strong class="highlight">✅ 해결:</strong> 누구에게, 어떤 형식으로, 얼마나 — <strong>3가지를 넣으세요</strong></p>
+                </div>
+                <div class="danger-box">
+                    <div class="box-title" style="color: #EF4444;">❌ 실수 3: 결과를 한 번에 완벽하게 기대하기</div>
+                    <p>처음부터 100점은 나오지 않습니다<br>
+                    <strong class="highlight">✅ 해결:</strong> 2~3번 피드백을 주면 <strong class="highlight-gold">90점 이상</strong>으로 올라갑니다!</p>
+                </div>
+            </div>
+            <span class="chapter-indicator">CH5 · 실수 방지</span>
+            <span class="slide-number">26</span>
+        </div>
+
+        <!-- ============================================
+             마무리 (슬라이드 27)
+             ============================================ -->
+
+        <!-- 슬라이드 27: 마무리 (밀도 A) -->
+        <div id="slide-27" class="slide cover-slide">
+            <div class="cover-content">
+                <div class="cover-label" style="color: var(--accent-light);">Congratulations!</div>
+                <h1 class="cover-title" style="font-size: 64px;">시작이 반입니다</h1>
+                <p class="cover-desc" style="font-size: 26px;">
+                    이제 AI에게 일을 시킬 수 있는<br>
+                    기본기를 갖추셨습니다.<br><br>
+                    <strong>오늘 배운 것을 직접 한 번 해보세요!</strong>
+                </p>
+                <div class="cover-badge" style="margin-top: 32px;">
+                    더 깊이 배우고 싶다면 → 노모어매뉴얼 유튜브 구독!
+                </div>
+                <p class="cover-author" style="margin-top: 32px;">
+                    YouTube @nomore_manual · Instagram @nomoremanual_official<br>
+                    <span style="opacity: 0.6; font-size: 16px;">© 2026 노모어매뉴얼. All rights reserved.</span>
+                </p>
+            </div>
+            <span class="slide-number">27</span>
+        </div>
+
+    </div><!-- /.slides-container -->
+
+    <!-- 네비게이션 JS (핀치 줌, 키보드, 스와이프 포함) -->
+    <script src="js/navigation.js"></script>
+</body>
+</html>
